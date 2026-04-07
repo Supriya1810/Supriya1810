@@ -18,10 +18,9 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yourportfolio.com-A78BFA?style=for-the-badge&logo=firefox&logoColor=white)](https://yourportfolio.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@email.com)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourusername)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supriya-shinde-793283169/)
+[![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supriyashinde6345@gmail.com)
 
 <br/>
 
@@ -160,50 +159,6 @@ Scalable, editor-friendly websites built on **Sanity, WordPress, or Webflow** �
 
 ---
 
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/yourusername/project-one">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-one&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-      </a>
-      <br/>
-      <sub><b>SaaS Landing Page</b> · Next.js · Tailwind · Framer Motion</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/yourusername/project-two">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-two&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-      </a>
-      <br/>
-      <sub><b>E-commerce Storefront</b> · React · Sanity CMS · GSAP</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/yourusername/project-three">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-three&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-      </a>
-      <br/>
-      <sub><b>Portfolio System</b> · Next.js · MDX · Tailwind CSS</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/yourusername/project-four">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-four&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-      </a>
-      <br/>
-      <sub><b>Dashboard UI Kit</b> · React · TypeScript · Recharts</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
-<br/>
-
----
 
 <br/>
 
@@ -252,7 +207,7 @@ I'm selective about the projects I take on — which means if we're a fit, you'l
 
 <br/>
 
-[![Email Me](https://img.shields.io/badge/Email-you%40email.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supriyashinde6345@gmail.com)
+[![Email Me](https://img.shields.io/badge/Email-supriyashinde6345@gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supriyashinde6345@gmail.com)
 
 <!-- [![Schedule a Call](https://img.shields.io/badge/Schedule-Calendly-00A2FF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/yourusername) -->
 <!-- [![Portfolio](https://img.shields.io/badge/View-Portfolio-1a1a2e?style=for-the-badge&logo=firefox&logoColor=A78BFA)](https://yourportfolio.com) -->
